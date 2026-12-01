@@ -13,7 +13,12 @@
 
 ## Vì sao ở tầng này
 
-Có thể mang rủi ro pháp lý theo Nghị định 356/2025
+1. Không chạm hơn một owner. Bảng chuyến đi chỉ có một owner là Trưởng khối Vận hành.
+2. Dữ liệu không rời công ty. SMS gửi từ hệ thống của CaseCo, không chuyển dữ liệu cho bên ngoài.
+3. Không cần ngân sách hay đổi ưu tiên.
+4. Rủi ro pháp lý được kiểm soát bằng điều kiện. Mục đích là SMS khuyến mãi cho chính khách của CaseCo, không phải mua bán hay chuyển giao. Rủi ro còn lại là sự đồng ý của khách và việc phân loại dữ liệu. Hai điểm này được xử lý bằng điều kiện 1 và 3, và DPO tham vấn (C) trước khi gửi. Nếu DPO kết luận lịch sử chuyến đi là dữ liệu nhạy cảm, quyết định phải đưa lên tầng Hội đồng.
+
+Theo quy chế, khi không có tín hiệu leo thang thì tầng dưới quyết và ghi sổ, nên Trưởng khối Vận hành ký.
 
 ## Điều kiện
 

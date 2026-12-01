@@ -2,13 +2,13 @@
 
 > Tự chấm theo [handout 07](../../docs/handouts/07-tu-cham-capstone.md). Điểm 1–5. Mọi điểm từ 2 trở lên phải có bằng chứng là **đường dẫn tới một file trong repo** ("cho tôi xem"); không có file thì là 1.
 
-| Chiều | Điểm (1–5) | Bằng chứng (đường dẫn file) | Bước tiếp theo |
-|---|---|---|---|
-| Vai trò | 5 | docs\handouts\01-ho-so-caseco.md | … |
-| Cơ quan và quyết định | 5 | ngay-02\lab-hoi-dong.md | … |
-| Chính sách và tiêu chuẩn | 3 | docs\handouts\04-tang-quyet-dinh-va-leo-thang.md | … |
-| Metadata và glossary | 5 | … | … |
-| Chất lượng dữ liệu | 5 | … | … |
-| Bảo vệ dữ liệu cá nhân | 3 | docs\handouts\08-trich-luat-91-2025.md | … |
+| Chiều                    | Điểm (1–5) | Bằng chứng (đường dẫn file)                                                                                 | Bước tiếp theo                                                                                                                                       |
+| ------------------------ | ---------- | ----------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Vai trò                  | 2          | ngay-02/lab-hoi-dong.md                                                                                     | Viết capstone/van-hanh/raci.md ghi owner, steward, custodian cho từng bảng dữ liệu của CaseCo, thêm ít nhất 2 quyết định ngoài 5 quyết định của Lab. |
+| Cơ quan và quyết định    | 2          | capstone/quyet-dinh/0002-sms-khuyen-mai-theo-tuyen.md; capstone/quyet-dinh/0003-chia-se-doi-tac-bao-hiem.md | Viết capstone/van-hanh/so-do-governance.md: bốn tầng, thành phần, nhịp họp, bốn tín hiệu leo thang và mô hình vận hành nhóm chọn.                    |
+| Chính sách và tiêu chuẩn | 1          | Chưa có file                                                                                                | Viết 1 chính sách và 1 tiêu chuẩn cho dữ liệu chuyến đi trong capstone/chinh-sach/, ghi tầng quy tắc, người duyệt, người thi hành, cách đo tuân thủ. |
+| Metadata và glossary     | 1          | Chưa có file                                                                                                | Tạo file glossary định nghĩa các thuật ngữ dùng chung (chuyến đi, hành khách, chuyến lặp lại, doanh thu theo kênh) và ghi ai duyệt định nghĩa.       |
+| Chất lượng dữ liệu       | 1          | Chưa có file                                                                                                | Viết quy tắc chất lượng cho bảng chuyến đi có ngưỡng và người đọc, ví dụ tỷ lệ bản ghi thiếu điểm đón không vượt ngưỡng mỗi ngày.                    |
+| Bảo vệ dữ liệu cá nhân   | 2          | capstone/quyet-dinh/0003-chia-se-doi-tac-bao-hiem.md                                                        | Lập hồ sơ đánh giá tác động cho luồng SMS khuyến mãi theo Điều 21 Luật 91/2025 và ghi rõ người phụ trách.                                            |
 
-Chiều nhóm muốn nâng trước khi hết khóa, và vì sao: …
+Chiều nhóm muốn nâng trước khi hết khóa, và vì sao: Chính sách và tiêu chuẩn, vì cả hai quyết định hôm nay (SMS khuyến mãi, chia sẻ cho đối tác bảo hiểm) đều phải dựa vào nhận định của từng người thay vì một chính sách đã ban hành; có chính sách thì các quyết định sau có căn cứ chung.
