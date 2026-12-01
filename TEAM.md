@@ -12,13 +12,17 @@
 |   1 | tqhungdl           |                       |                  | Chủ tịch hội đồng (trưởng văn phòng governance); Quan sát viên | Điền bản đầu của hai biên bản, `lab-hoi-dong.md` và một phần bảng mức trưởng thành |
 |   2 | double-n-021       |                       |                  | Trưởng Marketing                                               | Đề xuất mục tiêu cuối cùng và hai phương án Phần A, Phần B của hồ sơ MKT-07 để hội đồng thảo luận; tham gia lập bảng RACI 5 quyết định và rà soát hoàn thiện biên bản. |
 |   3 | chesschillchill    |                       |                  | Trưởng khối Vận hành                                           | Cập nhật biên bản 0002, 0003; hoàn thiện bảng mức trưởng thành                     |
-|   4 | kite1143           |                       |                  | Steward dữ liệu chuyến đi                                      |                                                                                    |
+|   4 | kite1143           |                       |                  | Steward dữ liệu chuyến đi                                      | Đánh giá chất lượng dữ liệu chuyến đi trong phiên họp và đề xuất không xuất bản dữ liệu thô. |
 |   5 | SonVinUni          |                       |                  | DPO (nhân sự bảo vệ dữ liệu cá nhân)                           | Rà soát hai đề xuất về bảo vệ dữ liệu cá nhân; hỏi rõ mục đích sử dụng, sự đồng ý của khách và khoản tiền đối tác trả. |
-|   6 | PhiHoangNamRaymond |                       |                  | Trưởng Data Engineering (custodian)                            |                                                                                    |
+|   6 | PhiHoangNamRaymond |                       |                  | Trưởng Data Engineering (custodian)                            | Rà soát phương án kỹ thuật cho luồng SMS tự động (lọc từ chối, log gửi) và cơ chế truyền, thu hồi dữ liệu với đối tác ngoài. |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được. Bài reflection cá nhân nộp riêng trên LMS.
+
+### @tqhungdl
+
+- **Phần tôi đã đóng góp**: Đóng vai Chủ tịch hội đồng và Quan sát viên; điều hành phiên họp MKT-07, chốt kết luận cho hai phần A và B; khởi tạo bản đầu của hai biên bản 0002, 0003, `ngay-02/lab-hoi-dong.md` và bảng mức trưởng thành.
 
 ### @SonVinUni
 
@@ -34,5 +38,13 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - **Phần tôi đã đóng góp**: Đóng vai Trưởng Marketing, đưa ra mục tiêu cuối cùng (tăng 10% chuyến lặp lại quý I/2027) và trình bày hai phương án đề xuất (Phần A dùng dữ liệu nội bộ gửi SMS, Phần B chia sẻ cho đối tác bảo hiểm) để hội đồng phản biện; tham gia xây dựng bảng RACI 5 quyết định và rà soát tính nhất quán của biên bản.
 - **Điều tôi học được**: Người đề xuất bài toán kinh doanh không thể chỉ tập trung vào mục tiêu tăng trưởng mà phải gắn đề xuất với đúng tầng quyết định, một chức danh chịu trách nhiệm ký (A) và ranh giới pháp lý — cùng một hồ sơ MKT-07 nhưng Phần A có thể chấp thuận có điều kiện ở tầng Owner, còn Phần B rời công ty và vi phạm quy định cấm mua bán dữ liệu cá nhân nên phải leo thang lên Hội đồng và dừng lại.
+
+### @kite1143
+
+- **Phần tôi đã đóng góp**: Đóng vai Steward dữ liệu chuyến đi; cảnh báo vấn đề chất lượng dữ liệu trong phiên họp và đề xuất không xuất bản dữ liệu thô.
+
+### @PhiHoangNamRaymond
+
+- **Phần tôi đã đóng góp**: Đóng vai Trưởng Data Engineering (custodian); rà soát phương án kỹ thuật cho luồng SMS tự động (lọc danh sách từ chối, log gửi định kỳ) và cơ chế truyền, giới hạn trường định danh, thu hồi/xóa khi gửi dữ liệu ra ngoài.
 
 PR của bài nhóm hiển thị công khai. Dùng tên GitHub và để trống hai cột họ tên, MSSV trong bản gửi qua PR. Nếu lớp cần các thông tin này, điền vào bản riêng và gửi qua kênh do giảng viên chỉ định.
