@@ -12,7 +12,7 @@ Nhóm 7 · ngày 2026-12-01 · ví dụ hư cấu ở CaseCo, hồ sơ đề xu�
 | Steward dữ liệu chuyến đi | kite1143 |
 | DPO (nhân sự bảo vệ dữ liệu cá nhân) | SonVinUni |
 | Trưởng Data Engineering (custodian) | PhiHoangNamRaymond |
-| Quan sát viên | tqhungdl |
+| Quan sát viên | anhphongtrng |
 
 ## Ghi chép phiên họp
 

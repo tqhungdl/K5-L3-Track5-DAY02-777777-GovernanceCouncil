@@ -9,12 +9,13 @@
 
 | STT | Tên GitHub         | Họ và tên (bản riêng) | MSSV (bản riêng) | Vai trong phiên họp                                            | Phần việc phụ trách                                                                |
 | --: | ------------------ | --------------------- | ---------------- | -------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
-|   1 | tqhungdl           |                       |                  | Chủ tịch hội đồng (trưởng văn phòng governance); Quan sát viên | Điền bản đầu của hai biên bản, `lab-hoi-dong.md` và một phần bảng mức trưởng thành |
+|   1 | tqhungdl           |       |                  | Chủ tịch hội đồng (trưởng văn phòng governance); Quan sát viên | Điền bản đầu của hai biên bản, `lab-hoi-dong.md` và một phần bảng mức trưởng thành |
 |   2 | double-n-021       |                       |                  | Trưởng Marketing                                               | Đề xuất mục tiêu cuối cùng và hai phương án Phần A, Phần B của hồ sơ MKT-07 để hội đồng thảo luận; tham gia lập bảng RACI 5 quyết định và rà soát hoàn thiện biên bản. |
 |   3 | chesschillchill    |                       |                  | Trưởng khối Vận hành                                           | Cập nhật biên bản 0002, 0003; hoàn thiện bảng mức trưởng thành                     |
 |   4 | kite1143           |                       |                  | Steward dữ liệu chuyến đi                                      | Đánh giá chất lượng dữ liệu chuyến đi trong phiên họp và đề xuất không xuất bản dữ liệu thô. |
 |   5 | SonVinUni          |                       |                  | DPO (nhân sự bảo vệ dữ liệu cá nhân)                           | Rà soát hai đề xuất về bảo vệ dữ liệu cá nhân; hỏi rõ mục đích sử dụng, sự đồng ý của khách và khoản tiền đối tác trả. |
 |   6 | PhiHoangNamRaymond |                       |                  | Trưởng Data Engineering (custodian)                            | Rà soát phương án kỹ thuật cho luồng SMS tự động (lọc từ chối, log gửi) và cơ chế truyền, thu hồi dữ liệu với đối tác ngoài. |
+|   7 | anhphongtrng |                   |                  | Quan sát viên                       |           Tổng hợp báo cáo                                                                         |
 
 ## INDIVIDUAL
 
@@ -33,6 +34,14 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - **Phần tôi đã đóng góp**: Đóng vai Trưởng Ban Vận hành, rà soát quyết định.
 - **Điều tôi học được**: Tầm quan trọng việc xác định đúng trách nhiệm, không để bên trên ùn tắc, bên dưới không học được, quyết được gì. Hiểu sâu hơn về RACI.
+
+### @tqhungdl
+- **Phần tôi đã đóng góp**: Đóng vai chủ tịch hội đồng, điền báo cáo ban đầu.
+- **Điều tôi học được**: Việc đưa ra đề xuất không đồng nghĩa với phải chấp thuận mà có thể từ chối hoặc bàn thay đổi lại điều kiện để đảm bảo quy chuẩn.
+
+### @anhphongtrng
+- **Phần tôi đã đóng góp**: Đóng vai quan sát viên, hỗ trợ viết báo cáo.
+- **Điều tôi học được**: Học được cách quan sát vấn đề với tầm nhìn rộng hơn.
 
 ### @double-n-021
 
