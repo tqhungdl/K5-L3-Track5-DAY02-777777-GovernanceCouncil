@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 02
 
-- **Tên nhóm** Nhóm 7
-- **Lớp**
+- **Tên nhóm**: Nhóm 7
+- **Lớp**: L3 - Track 5
 
 ## Thành viên và phân công
 
@@ -10,7 +10,7 @@
 | STT | Tên GitHub         | Họ và tên (bản riêng) | MSSV (bản riêng) | Vai trong phiên họp                                            | Phần việc phụ trách                                                                |
 | --: | ------------------ | --------------------- | ---------------- | -------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
 |   1 | tqhungdl           |                       |                  | Chủ tịch hội đồng (trưởng văn phòng governance); Quan sát viên | Điền bản đầu của hai biên bản, `lab-hoi-dong.md` và một phần bảng mức trưởng thành |
-|   2 | double-n-021       |                       |                  | Trưởng Marketing                                               |                                                                                    |
+|   2 | double-n-021       |                       |                  | Trưởng Marketing                                               | Đề xuất mục tiêu cuối cùng và hai phương án Phần A, Phần B của hồ sơ MKT-07 để hội đồng thảo luận; tham gia lập bảng RACI 5 quyết định và rà soát hoàn thiện biên bản. |
 |   3 | chesschillchill    |                       |                  | Trưởng khối Vận hành                                           | Cập nhật biên bản 0002, 0003; hoàn thiện bảng mức trưởng thành                     |
 |   4 | kite1143           |                       |                  | Steward dữ liệu chuyến đi                                      |                                                                                    |
 |   5 | SonVinUni          |                       |                  | DPO (nhân sự bảo vệ dữ liệu cá nhân)                           | Rà soát hai đề xuất về bảo vệ dữ liệu cá nhân; hỏi rõ mục đích sử dụng, sự đồng ý của khách và khoản tiền đối tác trả. |
@@ -19,13 +19,6 @@
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được. Bài reflection cá nhân nộp riêng trên LMS.
-
-### @ten-github
-
-- **Phần tôi đã đóng góp**
-- **Điều tôi học được**
-
-PR của bài nhóm hiển thị công khai. Dùng tên GitHub và để trống hai cột họ tên, MSSV trong bản gửi qua PR. Nếu lớp cần các thông tin này, điền vào bản riêng và gửi qua kênh do giảng viên chỉ định.
 
 ### @SonVinUni
 
@@ -36,5 +29,10 @@ PR của bài nhóm hiển thị công khai. Dùng tên GitHub và để trống
 
 - **Phần tôi đã đóng góp**: Đóng vai Trưởng Ban Vận hành, rà soát quyết định.
 - **Điều tôi học được**: Tầm quan trọng việc xác định đúng trách nhiệm, không để bên trên ùn tắc, bên dưới không học được, quyết được gì. Hiểu sâu hơn về RACI.
+
+### @double-n-021
+
+- **Phần tôi đã đóng góp**: Đóng vai Trưởng Marketing, đưa ra mục tiêu cuối cùng (tăng 10% chuyến lặp lại quý I/2027) và trình bày hai phương án đề xuất (Phần A dùng dữ liệu nội bộ gửi SMS, Phần B chia sẻ cho đối tác bảo hiểm) để hội đồng phản biện; tham gia xây dựng bảng RACI 5 quyết định và rà soát tính nhất quán của biên bản.
+- **Điều tôi học được**: Người đề xuất bài toán kinh doanh không thể chỉ tập trung vào mục tiêu tăng trưởng mà phải gắn đề xuất với đúng tầng quyết định, một chức danh chịu trách nhiệm ký (A) và ranh giới pháp lý — cùng một hồ sơ MKT-07 nhưng Phần A có thể chấp thuận có điều kiện ở tầng Owner, còn Phần B rời công ty và vi phạm quy định cấm mua bán dữ liệu cá nhân nên phải leo thang lên Hội đồng và dừng lại.
 
 PR của bài nhóm hiển thị công khai. Dùng tên GitHub và để trống hai cột họ tên, MSSV trong bản gửi qua PR. Nếu lớp cần các thông tin này, điền vào bản riêng và gửi qua kênh do giảng viên chỉ định.
