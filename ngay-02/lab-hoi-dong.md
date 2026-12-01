@@ -22,8 +22,8 @@ Bên ngoài: gửi thông tin khách đi 2 lần mỗi tháng, dữ liệu bao g
 Mục tiêu: tăng doanh thu
 - **Steward** (dữ liệu có dùng được không): Dữ liệu có vấn đề về chất lượng. 
 Không đề xuất xuất bản dữ liệu thô
-- **DPO** (căn cứ pháp lý cho từng phần): Đề nghị marketing làm rõ mục đích , hành khách có đồng ý chưa. Đề nghị steward và DE xác nhận nguồn dữ liệu.
-Đề xuất gửi tên, sđt, ngày đón đi sân bay cho đối tác, đề nghị làm rõ khoản tiền được trả để đổi lấy dữ liệu, đề nghị kiểm tra hồ sơ đánh giá.
+- **DPO** (căn cứ pháp lý cho từng phần): Đề nghị Marketing làm rõ mục đích, hành khách có đồng ý chưa. Đề nghị Steward và DE xác nhận nguồn dữ liệu.
+  Đề xuất gửi tên, sđt, ngày đón đi sân bay cho đối tác, đề nghị làm rõ khoản tiền được trả để đổi lấy dữ liệu, đề nghị kiểm tra hồ sơ đánh giá.
 - **Data Engineering** (phương án kỹ thuật): Có luồng SMS tự động định kỳ chưa, có lọc tách người từ chối nhận chưa, có log gửi để tăng 10% quý 1 2027 không.
 Gửi ra ngoài cho đối tác có cần rõ kênh truyền API chưa hay nhập file thủ công, giới hạn trường định danh, cơ chế thu hồi xóa cùng log khi đối tác đã nhận các yêu cầu.
 - **Owner (trưởng khối Vận hành)** (ý kiến của owner): Đồng ý và sẵn sàng ký, cho phép khách có lựa chọn nhận khuyến mãi hay không. 
